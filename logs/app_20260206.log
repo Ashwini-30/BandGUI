@@ -1,0 +1,25 @@
+2026-02-06 10:48:47 - BandGUI - INFO - Application starting...
+2026-02-06 10:49:36 - BandGUI - INFO - Navigated to Home page
+2026-02-06 10:49:36 - BandGUI - INFO - UI initialized successfully
+2026-02-06 10:49:44 - BandGUI - INFO - Navigated to Participant page
+2026-02-06 10:49:50 - BandGUI - INFO - Navigated to Gesture page for participant: Ash
+2026-02-06 10:49:52 - BandGUI - INFO - Navigated to Recording page - Participant: Ash, Gesture: M
+2026-02-06 10:50:09 - BandGUI - INFO - Navigated back to Gesture page from Recording
+2026-02-06 10:50:10 - BandGUI - INFO - Navigated to Participant page
+2026-02-06 10:50:11 - BandGUI - INFO - Navigated to Home page
+2026-02-06 10:52:10 - BandGUI - INFO - Application closing...
+2026-02-06 10:52:17 - BandGUI - INFO - Application starting...
+2026-02-06 10:52:18 - BandGUI - INFO - Navigated to Home page
+2026-02-06 10:52:18 - BandGUI - INFO - UI initialized successfully
+2026-02-06 10:52:27 - BandGUI - INFO - Navigated to Participant page
+2026-02-06 10:53:29 - BandGUI - INFO - Navigated to Gesture page for participant: Ash
+2026-02-06 10:53:32 - BandGUI - INFO - Navigated to Recording page - Participant: Ash, Gesture: Thumbs_Down
+2026-02-06 10:54:15 - BandGUI - INFO - Navigated back to Gesture page from Recording
+2026-02-06 10:54:17 - BandGUI - INFO - Navigated to Participant page
+2026-02-06 10:54:19 - BandGUI - INFO - Navigated to Home page
+2026-02-06 11:35:34 - BandGUI - INFO - Navigated to Participant page
+2026-02-06 11:35:36 - BandGUI - INFO - Navigated to Home page
+2026-02-06 11:35:38 - BandGUI - INFO - Navigated to Participant page
+2026-02-06 11:35:47 - BandGUI - INFO - Navigated to Gesture page for participant: Ash
+2026-02-06 11:35:56 - BandGUI - INFO - Navigated to Recording page - Participant: Ash, Gesture: Pronation
+2026-02-06 11:49:20 - BandGUI - INFO - Application closing...

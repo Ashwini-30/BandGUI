@@ -1,0 +1,242 @@
+2026-02-12 11:00:17 - BandGUI - INFO - Application starting...
+2026-02-12 11:00:45 - BandGUI - INFO - Navigated to Home page
+2026-02-12 11:00:45 - BandGUI - INFO - UI initialized successfully
+2026-02-12 11:00:47 - BandGUI - INFO - Navigated to Participant page
+2026-02-12 11:00:50 - BandGUI - INFO - Navigated to Gesture page for participant: Ashwini
+2026-02-12 11:00:54 - BandGUI - INFO - Navigated to Recording page - Participant: Ashwini, Gesture: 9
+2026-02-12 11:11:36 - BandGUI - INFO - Application starting...
+2026-02-12 11:11:49 - BandGUI - INFO - Navigated to Home page
+2026-02-12 11:11:49 - BandGUI - INFO - UI initialized successfully
+2026-02-12 11:11:53 - BandGUI - INFO - Navigated to Participant page
+2026-02-12 11:11:57 - BandGUI - INFO - Navigated to Gesture page for participant: Ashwini
+2026-02-12 11:11:59 - BandGUI - INFO - Navigated to Recording page - Participant: Ashwini, Gesture: D
+2026-02-12 11:20:28 - BandGUI - INFO - Application starting...
+2026-02-12 11:20:42 - BandGUI - INFO - Navigated to Home page
+2026-02-12 11:20:42 - BandGUI - INFO - UI initialized successfully
+2026-02-12 11:20:46 - BandGUI - INFO - Navigated to Participant page
+2026-02-12 11:20:50 - BandGUI - INFO - Navigated to Gesture page for participant: Ashwini
+2026-02-12 11:20:53 - BandGUI - INFO - Navigated to Recording page - Participant: Ashwini, Gesture: F
+2026-02-12 11:25:53 - BandGUI - INFO - Application starting...
+2026-02-12 11:26:06 - BandGUI - INFO - Navigated to Home page
+2026-02-12 11:26:06 - BandGUI - INFO - UI initialized successfully
+2026-02-12 11:26:12 - BandGUI - INFO - Navigated to Participant page
+2026-02-12 11:26:15 - BandGUI - INFO - Navigated to Gesture page for participant: Ashwini
+2026-02-12 11:26:18 - BandGUI - INFO - Navigated to Recording page - Participant: Ashwini, Gesture: I
+2026-02-12 11:34:39 - BandGUI - INFO - Application starting...
+2026-02-12 11:34:52 - BandGUI - INFO - Navigated to Home page
+2026-02-12 11:34:52 - BandGUI - INFO - UI initialized successfully
+2026-02-12 11:34:53 - BandGUI - INFO - Navigated to Participant page
+2026-02-12 11:34:58 - BandGUI - INFO - Navigated to Gesture page for participant: Ashwini
+2026-02-12 11:35:01 - BandGUI - INFO - Navigated to Recording page - Participant: Ashwini, Gesture: F
+2026-02-12 11:42:43 - BandGUI - INFO - Application starting...
+2026-02-12 11:42:57 - BandGUI - INFO - Navigated to Home page
+2026-02-12 11:42:57 - BandGUI - INFO - UI initialized successfully
+2026-02-12 11:43:04 - BandGUI - INFO - Navigated to Participant page
+2026-02-12 11:43:06 - BandGUI - INFO - Navigated to Gesture page for participant: Ashwini
+2026-02-12 11:43:10 - BandGUI - INFO - Navigated to Recording page - Participant: Ashwini, Gesture: Thumbs_Up
+2026-02-12 11:51:15 - BandGUI - INFO - Application starting...
+2026-02-12 11:51:30 - BandGUI - INFO - Navigated to Home page
+2026-02-12 11:51:30 - BandGUI - INFO - UI initialized successfully
+2026-02-12 11:51:48 - BandGUI - INFO - Navigated to Participant page
+2026-02-12 11:51:51 - BandGUI - INFO - Navigated to Gesture page for participant: Ashwini
+2026-02-12 11:51:54 - BandGUI - INFO - Navigated to Recording page - Participant: Ashwini, Gesture: J
+2026-02-12 11:57:47 - BandGUI - INFO - Navigated back to Gesture page from Recording
+2026-02-12 11:57:48 - BandGUI - INFO - Navigated to Participant page
+2026-02-12 11:57:58 - BandGUI - INFO - Navigated to Gesture page for participant: Ashwini
+2026-02-12 11:58:01 - BandGUI - INFO - Navigated to Recording page - Participant: Ashwini, Gesture: X
+2026-02-12 12:00:43 - BandGUI - INFO - Application starting...
+2026-02-12 12:00:56 - BandGUI - INFO - Navigated to Home page
+2026-02-12 12:00:56 - BandGUI - INFO - UI initialized successfully
+2026-02-12 12:00:58 - BandGUI - INFO - Navigated to Participant page
+2026-02-12 12:01:05 - BandGUI - INFO - Navigated to Gesture page for participant: Ashwini
+2026-02-12 12:01:09 - BandGUI - INFO - Navigated to Recording page - Participant: Ashwini, Gesture: Thumbs_Down
+2026-02-12 12:04:57 - BandGUI - INFO - Application closing...
+2026-02-12 12:06:40 - BandGUI - INFO - Application starting...
+2026-02-12 12:06:53 - BandGUI - INFO - Navigated to Home page
+2026-02-12 12:06:53 - BandGUI - INFO - UI initialized successfully
+2026-02-12 12:06:55 - BandGUI - INFO - Navigated to Participant page
+2026-02-12 12:06:58 - BandGUI - INFO - Navigated to Gesture page for participant: Ashwini
+2026-02-12 12:07:01 - BandGUI - INFO - Navigated to Recording page - Participant: Ashwini, Gesture: G
+2026-02-12 12:10:14 - BandGUI - INFO - Application starting...
+2026-02-12 12:10:27 - BandGUI - INFO - Navigated to Home page
+2026-02-12 12:10:27 - BandGUI - INFO - UI initialized successfully
+2026-02-12 12:10:30 - BandGUI - INFO - Navigated to Participant page
+2026-02-12 12:10:32 - BandGUI - INFO - Navigated to Gesture page for participant: Ashwini
+2026-02-12 12:10:34 - BandGUI - INFO - Navigated to Recording page - Participant: Ashwini, Gesture: N
+2026-02-12 12:13:13 - BandGUI - INFO - Application starting...
+2026-02-12 12:13:26 - BandGUI - INFO - Navigated to Home page
+2026-02-12 12:13:26 - BandGUI - INFO - UI initialized successfully
+2026-02-12 12:13:28 - BandGUI - INFO - Navigated to Participant page
+2026-02-12 12:13:30 - BandGUI - INFO - Navigated to Gesture page for participant: Ashwini
+2026-02-12 12:13:34 - BandGUI - INFO - Navigated to Recording page - Participant: Ashwini, Gesture: A
+2026-02-12 12:16:17 - BandGUI - INFO - Application starting...
+2026-02-12 12:16:31 - BandGUI - INFO - Navigated to Home page
+2026-02-12 12:16:31 - BandGUI - INFO - UI initialized successfully
+2026-02-12 12:16:32 - BandGUI - INFO - Navigated to Participant page
+2026-02-12 12:16:38 - BandGUI - INFO - Navigated to Gesture page for participant: Ashwini
+2026-02-12 12:16:41 - BandGUI - INFO - Navigated to Recording page - Participant: Ashwini, Gesture: B
+2026-02-12 12:23:01 - BandGUI - INFO - Application starting...
+2026-02-12 12:23:16 - BandGUI - INFO - Navigated to Home page
+2026-02-12 12:23:16 - BandGUI - INFO - UI initialized successfully
+2026-02-12 12:23:18 - BandGUI - INFO - Navigated to Participant page
+2026-02-12 12:23:21 - BandGUI - INFO - Navigated to Gesture page for participant: Ashwini
+2026-02-12 12:23:23 - BandGUI - INFO - Navigated to Recording page - Participant: Ashwini, Gesture: N
+2026-02-12 12:25:07 - BandGUI - INFO - Application closing...
+2026-02-12 13:11:06 - BandGUI - INFO - Application starting...
+2026-02-12 13:11:19 - BandGUI - INFO - Navigated to Home page
+2026-02-12 13:11:19 - BandGUI - INFO - UI initialized successfully
+2026-02-12 13:11:32 - BandGUI - INFO - Navigated to Participant page
+2026-02-12 13:11:36 - BandGUI - INFO - Navigated to Gesture page for participant: Ashwini
+2026-02-12 13:11:39 - BandGUI - INFO - Navigated to Recording page - Participant: Ashwini, Gesture: O
+2026-02-12 13:21:32 - BandGUI - INFO - Application starting...
+2026-02-12 13:21:45 - BandGUI - INFO - Navigated to Home page
+2026-02-12 13:21:45 - BandGUI - INFO - UI initialized successfully
+2026-02-12 13:21:55 - BandGUI - INFO - Navigated to Participant page
+2026-02-12 13:21:58 - BandGUI - INFO - Navigated to Gesture page for participant: Ashwini
+2026-02-12 13:22:02 - BandGUI - INFO - Navigated to Recording page - Participant: Ashwini, Gesture: Z
+2026-02-12 13:32:58 - BandGUI - INFO - Application starting...
+2026-02-12 13:33:11 - BandGUI - INFO - Navigated to Home page
+2026-02-12 13:33:11 - BandGUI - INFO - UI initialized successfully
+2026-02-12 13:33:42 - BandGUI - INFO - Navigated to Participant page
+2026-02-12 13:33:58 - BandGUI - INFO - Navigated to Gesture page for participant: Ashwini
+2026-02-12 13:34:02 - BandGUI - INFO - Navigated to Recording page - Participant: Ashwini, Gesture: Z
+2026-02-12 13:36:51 - BandGUI - INFO - Application starting...
+2026-02-12 13:37:05 - BandGUI - INFO - Navigated to Home page
+2026-02-12 13:37:05 - BandGUI - INFO - UI initialized successfully
+2026-02-12 13:37:07 - BandGUI - INFO - Navigated to Participant page
+2026-02-12 13:37:12 - BandGUI - INFO - Navigated to Gesture page for participant: Ashwini
+2026-02-12 13:37:18 - BandGUI - INFO - Navigated to Recording page - Participant: Ashwini, Gesture: Z
+2026-02-12 13:44:09 - BandGUI - INFO - Application starting...
+2026-02-12 13:44:23 - BandGUI - INFO - Navigated to Home page
+2026-02-12 13:44:23 - BandGUI - INFO - UI initialized successfully
+2026-02-12 13:44:24 - BandGUI - INFO - Navigated to Participant page
+2026-02-12 13:44:27 - BandGUI - INFO - Navigated to Gesture page for participant: Ashwini
+2026-02-12 13:44:31 - BandGUI - INFO - Navigated to Recording page - Participant: Ashwini, Gesture: K
+2026-02-12 13:49:33 - BandGUI - INFO - Application starting...
+2026-02-12 13:49:49 - BandGUI - INFO - Navigated to Home page
+2026-02-12 13:49:49 - BandGUI - INFO - UI initialized successfully
+2026-02-12 13:50:00 - BandGUI - INFO - Navigated to Participant page
+2026-02-12 13:50:05 - BandGUI - INFO - Navigated to Gesture page for participant: Ashwini
+2026-02-12 13:50:08 - BandGUI - INFO - Navigated to Recording page - Participant: Ashwini, Gesture: I
+2026-02-12 17:42:50 - BandGUI - INFO - Application starting...
+2026-02-12 17:43:24 - BandGUI - INFO - Navigated to Home page
+2026-02-12 17:43:24 - BandGUI - INFO - UI initialized successfully
+2026-02-12 17:44:00 - BandGUI - INFO - Navigated to Participant page
+2026-02-12 17:44:02 - BandGUI - INFO - Navigated to Gesture page for participant: Ashwini
+2026-02-12 17:44:05 - BandGUI - INFO - Navigated to Recording page - Participant: Ashwini, Gesture: F
+2026-02-12 17:51:42 - BandGUI - INFO - Application closing...
+2026-02-12 17:53:25 - BandGUI - INFO - Application starting...
+2026-02-12 17:54:20 - BandGUI - INFO - Application starting...
+2026-02-12 17:54:33 - BandGUI - INFO - Navigated to Home page
+2026-02-12 17:54:33 - BandGUI - INFO - UI initialized successfully
+2026-02-12 17:54:36 - BandGUI - INFO - Navigated to Participant page
+2026-02-12 17:54:38 - BandGUI - INFO - Navigated to Gesture page for participant: Ashwini
+2026-02-12 17:54:41 - BandGUI - INFO - Navigated to Recording page - Participant: Ashwini, Gesture: H
+2026-02-12 18:04:12 - BandGUI - INFO - Application starting...
+2026-02-12 18:04:25 - BandGUI - INFO - Navigated to Home page
+2026-02-12 18:04:25 - BandGUI - INFO - UI initialized successfully
+2026-02-12 18:04:31 - BandGUI - INFO - Navigated to Participant page
+2026-02-12 18:04:34 - BandGUI - INFO - Navigated to Gesture page for participant: Ashwini
+2026-02-12 18:04:39 - BandGUI - INFO - Navigated to Recording page - Participant: Ashwini, Gesture: Flex
+2026-02-12 18:39:09 - BandGUI - INFO - Application starting...
+2026-02-12 18:39:25 - BandGUI - INFO - Navigated to Home page
+2026-02-12 18:39:25 - BandGUI - INFO - UI initialized successfully
+2026-02-12 18:39:26 - BandGUI - INFO - Navigated to Participant page
+2026-02-12 18:39:29 - BandGUI - INFO - Navigated to Gesture page for participant: Ashwini
+2026-02-12 18:39:33 - BandGUI - INFO - Navigated to Recording page - Participant: Ashwini, Gesture: Q
+2026-02-12 19:20:42 - BandGUI - INFO - Application starting...
+2026-02-12 19:20:57 - BandGUI - INFO - Navigated to Home page
+2026-02-12 19:20:57 - BandGUI - INFO - UI initialized successfully
+2026-02-12 19:21:13 - BandGUI - INFO - Navigated to Participant page
+2026-02-12 19:21:16 - BandGUI - INFO - Navigated to Gesture page for participant: Ashwini
+2026-02-12 19:21:20 - BandGUI - INFO - Navigated to Recording page - Participant: Ashwini, Gesture: Thumbs_Up
+2026-02-12 19:27:10 - BandGUI - INFO - Application starting...
+2026-02-12 19:27:23 - BandGUI - INFO - Navigated to Home page
+2026-02-12 19:27:23 - BandGUI - INFO - UI initialized successfully
+2026-02-12 19:27:26 - BandGUI - INFO - Navigated to Participant page
+2026-02-12 19:27:28 - BandGUI - INFO - Navigated to Gesture page for participant: Ashwini
+2026-02-12 19:27:32 - BandGUI - INFO - Navigated to Recording page - Participant: Ashwini, Gesture: E
+2026-02-12 19:34:42 - BandGUI - INFO - Application starting...
+2026-02-12 19:34:56 - BandGUI - INFO - Navigated to Home page
+2026-02-12 19:34:56 - BandGUI - INFO - UI initialized successfully
+2026-02-12 19:34:57 - BandGUI - INFO - Navigated to Participant page
+2026-02-12 19:35:00 - BandGUI - INFO - Navigated to Gesture page for participant: Ashwini
+2026-02-12 19:35:04 - BandGUI - INFO - Navigated to Recording page - Participant: Ashwini, Gesture: T
+2026-02-12 20:07:42 - BandGUI - INFO - Application starting...
+2026-02-12 20:07:57 - BandGUI - INFO - Navigated to Home page
+2026-02-12 20:07:57 - BandGUI - INFO - UI initialized successfully
+2026-02-12 20:11:21 - BandGUI - INFO - Navigated to Participant page
+2026-02-12 20:11:26 - BandGUI - INFO - Navigated to Gesture page for participant: Ashwini
+2026-02-12 20:11:30 - BandGUI - INFO - Navigated to Recording page - Participant: Ashwini, Gesture: K
+2026-02-12 20:18:57 - BandGUI - INFO - Application starting...
+2026-02-12 20:19:13 - BandGUI - INFO - Navigated to Home page
+2026-02-12 20:19:13 - BandGUI - INFO - UI initialized successfully
+2026-02-12 20:19:54 - BandGUI - INFO - Navigated to Participant page
+2026-02-12 20:19:56 - BandGUI - INFO - Navigated to Gesture page for participant: Ashwini
+2026-02-12 20:19:59 - BandGUI - INFO - Navigated to Recording page - Participant: Ashwini, Gesture: G
+2026-02-12 20:29:40 - BandGUI - INFO - Application closing...
+2026-02-12 20:29:51 - BandGUI - INFO - Application starting...
+2026-02-12 20:30:04 - BandGUI - INFO - Navigated to Home page
+2026-02-12 20:30:04 - BandGUI - INFO - UI initialized successfully
+2026-02-12 20:30:06 - BandGUI - INFO - Navigated to Participant page
+2026-02-12 20:30:10 - BandGUI - INFO - Navigated to Gesture page for participant: Ashwini
+2026-02-12 20:30:24 - BandGUI - INFO - Navigated to Recording page - Participant: Ashwini, Gesture: H
+2026-02-12 20:36:04 - BandGUI - INFO - Application starting...
+2026-02-12 20:36:18 - BandGUI - INFO - Navigated to Home page
+2026-02-12 20:36:18 - BandGUI - INFO - UI initialized successfully
+2026-02-12 20:36:24 - BandGUI - INFO - Navigated to Participant page
+2026-02-12 20:36:28 - BandGUI - INFO - Navigated to Gesture page for participant: Ashwini
+2026-02-12 20:36:32 - BandGUI - INFO - Navigated to Recording page - Participant: Ashwini, Gesture: M
+2026-02-12 20:39:18 - BandGUI - INFO - Application starting...
+2026-02-12 20:39:31 - BandGUI - INFO - Navigated to Home page
+2026-02-12 20:39:31 - BandGUI - INFO - UI initialized successfully
+2026-02-12 20:39:38 - BandGUI - INFO - Navigated to Participant page
+2026-02-12 20:39:41 - BandGUI - INFO - Navigated to Gesture page for participant: Ashwini
+2026-02-12 20:39:46 - BandGUI - INFO - Navigated to Recording page - Participant: Ashwini, Gesture: M
+2026-02-12 20:45:59 - BandGUI - INFO - Application starting...
+2026-02-12 20:46:13 - BandGUI - INFO - Navigated to Home page
+2026-02-12 20:46:13 - BandGUI - INFO - UI initialized successfully
+2026-02-12 20:46:16 - BandGUI - INFO - Navigated to Participant page
+2026-02-12 20:46:31 - BandGUI - INFO - Navigated to Gesture page for participant: Ashwini
+2026-02-12 20:46:35 - BandGUI - INFO - Navigated to Recording page - Participant: Ashwini, Gesture: Q
+2026-02-12 20:51:17 - BandGUI - INFO - Application starting...
+2026-02-12 20:51:30 - BandGUI - INFO - Navigated to Home page
+2026-02-12 20:51:30 - BandGUI - INFO - UI initialized successfully
+2026-02-12 20:51:39 - BandGUI - INFO - Navigated to Participant page
+2026-02-12 20:51:42 - BandGUI - INFO - Navigated to Gesture page for participant: Ashwini
+2026-02-12 20:51:46 - BandGUI - INFO - Navigated to Recording page - Participant: Ashwini, Gesture: J
+2026-02-12 21:05:51 - BandGUI - INFO - Application starting...
+2026-02-12 21:06:05 - BandGUI - INFO - Navigated to Home page
+2026-02-12 21:06:05 - BandGUI - INFO - UI initialized successfully
+2026-02-12 21:06:07 - BandGUI - INFO - Navigated to Participant page
+2026-02-12 21:06:11 - BandGUI - INFO - Navigated to Home page
+2026-02-12 21:06:23 - BandGUI - INFO - Navigated to Participant page
+2026-02-12 21:06:25 - BandGUI - INFO - Navigated to Gesture page for participant: Ashwini
+2026-02-12 21:06:30 - BandGUI - INFO - Navigated to Recording page - Participant: Ashwini, Gesture: W
+2026-02-12 21:16:45 - BandGUI - INFO - Application starting...
+2026-02-12 21:16:58 - BandGUI - INFO - Navigated to Home page
+2026-02-12 21:16:58 - BandGUI - INFO - UI initialized successfully
+2026-02-12 21:17:00 - BandGUI - INFO - Navigated to Participant page
+2026-02-12 21:17:02 - BandGUI - INFO - Navigated to Gesture page for participant: Ashwini
+2026-02-12 21:17:07 - BandGUI - INFO - Navigated to Recording page - Participant: Ashwini, Gesture: V
+2026-02-12 21:18:12 - BandGUI - INFO - Application closing...
+2026-02-12 21:19:13 - BandGUI - INFO - Application starting...
+2026-02-12 21:19:26 - BandGUI - INFO - Navigated to Home page
+2026-02-12 21:19:26 - BandGUI - INFO - UI initialized successfully
+2026-02-12 21:19:27 - BandGUI - INFO - Navigated to Participant page
+2026-02-12 21:19:30 - BandGUI - INFO - Navigated to Gesture page for participant: Ashwini
+2026-02-12 21:19:34 - BandGUI - INFO - Navigated to Recording page - Participant: Ashwini, Gesture: Z
+2026-02-12 21:23:39 - BandGUI - INFO - Application starting...
+2026-02-12 21:23:52 - BandGUI - INFO - Application starting...
+2026-02-12 21:25:11 - BandGUI - INFO - Application starting...
+2026-02-12 21:25:25 - BandGUI - INFO - Navigated to Home page
+2026-02-12 21:25:25 - BandGUI - INFO - UI initialized successfully
+2026-02-12 21:25:26 - BandGUI - INFO - Navigated to Participant page
+2026-02-12 21:25:29 - BandGUI - INFO - Navigated to Gesture page for participant: Ashwini
+2026-02-12 21:25:31 - BandGUI - INFO - Navigated to Recording page - Participant: Ashwini, Gesture: N
+2026-02-12 21:26:37 - BandGUI - INFO - Application starting...
+2026-02-12 21:26:50 - BandGUI - INFO - Navigated to Home page
+2026-02-12 21:26:50 - BandGUI - INFO - UI initialized successfully
+2026-02-12 21:26:52 - BandGUI - INFO - Navigated to Participant page
+2026-02-12 21:26:58 - BandGUI - INFO - Navigated to Gesture page for participant: Ashwini
+2026-02-12 21:27:02 - BandGUI - INFO - Navigated to Recording page - Participant: Ashwini, Gesture: W
